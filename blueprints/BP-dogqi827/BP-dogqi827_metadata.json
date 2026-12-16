@@ -14,7 +14,6 @@
             "execute_in_parallel": false,
             "id": "BDI-zu6kqg4b",
             "name": "AKS Namespace",
-            "parameter_defaults": [],
             "rate": null,
             "run_on_scale_up": true,
             "show_on_order_form": true,
@@ -37,7 +36,7 @@
     "labels": [
         {
             "color": null,
-            "id": "TAG-rvep5iv0",
+            "id": "TAG-wh49tcv0",
             "image": null,
             "name": "Azure",
             "parent": {
@@ -57,7 +56,7 @@
             "sequence": 0
         }
     ],
-    "last_updated": "2026-10-19",
+    "last_updated": "2026-12-16",
     "management_actions": [
         {
             "dependencies": {
@@ -104,7 +103,6 @@
     ],
     "metadata_version": "2026.1.0",
     "name": "AKS Namespace",
-    "parameters": [],
     "resource_name_template": null,
     "resource_type": {
         "categories": [],
