@@ -37,7 +37,7 @@
     "labels": [
         {
             "color": null,
-            "id": "TAG-rvep5iv0",
+            "id": "TAG-wh49tcv0",
             "image": null,
             "name": "Azure",
             "parent": {
@@ -57,7 +57,7 @@
             "sequence": 0
         }
     ],
-    "last_updated": "2026-10-19",
+    "last_updated": "2026-12-16",
     "management_actions": [
         {
             "dependencies": {
@@ -133,6 +133,7 @@
             "execute_in_parallel": false,
             "id": "BDI-nas1d4rd",
             "name": "Teardown AKS Namespace",
+            "parameter_defaults": [],
             "rate": null,
             "run_on_scale_up": false,
             "show_on_order_form": false,
